@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+
+    <application
+        android:name=".MyApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ControlAsistencia">
+        
+        <receiver
+            android:name=".notifications.AsistenciaAlarmReceiver"
+            android:exported="false" />
+
+        <receiver
+            android:name=".notifications.BootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+            </intent-filter>
+        </receiver>
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+        <activity
+            android:name=".iu.trabajador.TrabajadorFormActivity"
+            android:exported="false"
+            android:label="@string/title_activity_trabajador_form"
+            android:theme="@style/Theme.ControlAsistencia" />
+        <activity
+            android:name=".iu.trabajador.TrabajadorListActivity"
+            android:exported="false"
+            android:label="@string/title_activity_trabajador_list"
+            android:theme="@style/Theme.ControlAsistencia" />
+        <activity
+            android:name=".iu.trabajador.AgregarTrabajadoresExistentesActivity"
+            android:exported="false"
+            android:label="Agregar Trabajadores"
+            android:theme="@style/Theme.ControlAsistencia" />
+        <activity
+            android:name=".iu.asistencia.AsistenciaActivity"
+            android:exported="false"
+            android:label="@string/title_activity_asistencia"
+            android:theme="@style/Theme.ControlAsistencia" />
+        <activity
+            android:name=".iu.historial.HistorialActivity"
+            android:exported="false"
+            android:label="@string/title_activity_historial"
+            android:theme="@style/Theme.ControlAsistencia" />
+        <activity
+            android:name=".iu.sucursal.DashboardActivity"
+            android:exported="false"
+            android:label="@string/title_activity_dashboard"
+            android:theme="@style/Theme.ControlAsistencia" />
+        <activity
+            android:name=".iu.sucursal.SucursalFormActivity"
+            android:exported="false"
+            android:label="@string/title_activity_sucursal_form"
+            android:theme="@style/Theme.ControlAsistencia" />
+        <activity
+            android:name=".iu.sucursal.SucursalListActivity"
+            android:exported="false"
+            android:label="@string/title_activity_sucursal_list"
+            android:theme="@style/Theme.ControlAsistencia" />
+        <activity
+            android:name=".iu.login.LoginActivity"
+            android:exported="false"
+            android:label="@string/title_activity_login"
+            android:theme="@style/Theme.ControlAsistencia" />
+        <activity
+            android:name=".iu.encargado.EncargadoAdminActivity"
+            android:exported="false"
+            android:label="@string/title_activity_encargado_admin"
+            android:theme="@style/Theme.ControlAsistencia" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.ControlAsistencia">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

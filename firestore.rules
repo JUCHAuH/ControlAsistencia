@@ -1,0 +1,28 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Permitir lectura y escritura a todas las colecciones
+    // IMPORTANTE: Estas reglas son para desarrollo/testing
+    // En producción, debes implementar autenticación y reglas más estrictas
+    
+    match /sucursales/{document=**} {
+      allow read, write: if true;
+    }
+    
+    match /trabajadores/{document=**} {
+      allow read, write: if true;
+    }
+    
+    match /asistencias/{document=**} {
+      allow read, write: if true;
+    }
+    
+    match /encargados/{document=**} {
+      allow read, write: if true;
+    }
+    
+    match /encargado_sucursales/{document=**} {
+      allow read, write: if true;
+    }
+  }
+}

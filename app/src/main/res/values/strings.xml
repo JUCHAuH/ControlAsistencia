@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Asistencia Empresa Camacho</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="title_activity_encargado_admin">Gestionar Encargados</string>
+    <string name="title_activity_sucursal_list">SucursalListActivity</string>
+    <string name="title_activity_sucursal_form">SucursalFormActivity</string>
+    <string name="title_activity_dashboard">DashboardActivity</string>
+    <string name="title_activity_trabajador_list">TrabajadorListActivity</string>
+    <string name="title_activity_trabajador_form">TrabajadorFormActivity</string>
+    <string name="title_activity_asistencia">AsistenciaActivity</string>
+    <string name="title_activity_historial">HistorialActivity</string>
+</resources>
