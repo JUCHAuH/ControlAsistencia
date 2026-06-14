@@ -124,7 +124,7 @@ app/src/main/java/com/jucha/controlasistencia/
 
 1. Clonar el repositorio:
    ```bash
-   git clone <url-del-repositorio>
+   git clone https://github.com/JUCHAuH/ControlAsistencia.git
    ```
 2. Agregar el archivo `google-services.json` del proyecto de Firebase en `app/`.
 3. Configurar las reglas de Firestore (ver [`FIREBASE_SETUP.md`](FIREBASE_SETUP.md)).

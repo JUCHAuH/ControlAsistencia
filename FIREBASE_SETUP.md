@@ -1,6 +1,6 @@
 # Configuración de Firebase para Sincronización
 
-## ⚠️ IMPORTANTE: Configurar Reglas de Firestore
+## IMPORTANTE: Configurar Reglas de Firestore
 
 Para que la sincronización funcione entre dispositivos, debes configurar las reglas de Firebase Firestore.
 
@@ -51,7 +51,7 @@ service cloud.firestore {
      - `trabajadores` (tiene campos obsoletos)
      - `asistencias` (opcional)
 
-## 🔧 Verificar Sincronización
+## Verificar Sincronización
 
 ### Después de configurar las reglas:
 
@@ -70,7 +70,7 @@ En Android Studio, abre **Logcat** y filtra por:
 - `FirebaseDownload` - Ver descarga inicial
 - `FirebaseSyncManager` - Ver subida de datos
 
-## 📱 Solución de Problemas
+## Solución de Problemas
 
 ### Proyectos duplicados:
 - Desinstala la app completamente
@@ -87,7 +87,7 @@ En Android Studio, abre **Logcat** y filtra por:
 - Limpia el proyecto: `.\gradlew clean`
 - Vuelve a ejecutar
 
-## 🔐 Seguridad
+## Seguridad
 
 **ADVERTENCIA**: Las reglas actuales permiten acceso total sin autenticación.
 
